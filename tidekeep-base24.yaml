@@ -1,0 +1,36 @@
+system: "base24"
+name: "Tidekeep"
+slug: "tidekeep"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- midnight coast & wet stone ramp ---
+  base00: "#0C1424" # Midnight Tide   - default background
+  base01: "#172438" # Keep Court      - lighter background
+  base02: "#263850" # Storm Harbor    - selection background
+  base03: "#6D8387" # Sea Mist        - comments / muted text
+  base04: "#6D8387" # Weathered Slate - dark foreground
+  base05: "#D9D9D2" # Salt Parchment  - default foreground
+  base06: "#A8B8B9" # Gull Wing       - light foreground
+  base07: "#F4EEE2" # Starlight Wash  - brightest foreground
+
+  # --- coastal pigment & lantern wash accents ---
+  base08: "#986E6A" # Rust Buoy       - red / error
+  base09: "#D9A58C" # Warm Horizon    - orange / warning
+  base0A: "#AA8C6C" # Lantern Sand    - yellow
+  base0B: "#708C79" # Kelp Lichen     - green
+  base0C: "#80A8AB" # Tidepool Glass  - cyan
+  base0D: "#748EAE" # Deep Channel    - blue
+  base0E: "#99859C" # Dusk Heather    - purple
+  base0F: "#BDB1A1" # Driftwood Stone - brown / special
+
+  # --- base24 extension ---
+  base10: "#090F1C" # Outer Ring      - darker background
+  base11: "#060B15" # Abyssal Watch   - darkest background
+  base12: "#BF827D" # Beacon Clay     - bright red
+  base13: "#C8AA82" # Gold Break      - bright orange / yellow
+  base14: "#93A897" # Seafoam Sage    - bright green
+  base15: "#A5C3C2" # Shallow Spray   - bright cyan
+  base16: "#91ACCB" # Moonlit Shoal   - bright blue
+  base17: "#B6A2B9" # Twilight Shell  - bright purple

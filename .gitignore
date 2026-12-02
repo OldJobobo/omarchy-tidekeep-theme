@@ -1,0 +1,9 @@
+.work/
+frameshot.toml
+.frameshot-capture.*/
+.DS_Store
+*.bak
+*.swp
+*~
+__pycache__/
+*.py[cod]

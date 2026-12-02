@@ -1,0 +1,24 @@
+/* Optional GTK override; requires the user's theme integration. */
+@define-color background #0c1424;
+@define-color foreground #d9d9d2;
+@define-color window_bg_color #0c1424;
+@define-color window_fg_color #d9d9d2;
+@define-color view_bg_color #0c1424;
+@define-color view_fg_color #d9d9d2;
+@define-color headerbar_bg_color #172438;
+@define-color headerbar_fg_color #d9d9d2;
+@define-color sidebar_bg_color #172438;
+@define-color sidebar_fg_color #a8b8b9;
+@define-color card_bg_color #172438;
+@define-color card_fg_color #d9d9d2;
+@define-color popover_bg_color #172438;
+@define-color popover_fg_color #d9d9d2;
+@define-color accent_bg_color #d9a58c;
+@define-color accent_fg_color #0c1424;
+@define-color accent_color #d9a58c;
+@define-color theme_selected_bg_color #263850;
+@define-color theme_selected_fg_color #d9d9d2;
+@define-color destructive_bg_color #bf827d;
+@define-color success_bg_color #93a897;
+@define-color warning_bg_color #c8aa82;
+@define-color borders #51666b;

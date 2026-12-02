@@ -1,0 +1,131 @@
+# Tidekeep: portal C — midnight surfaces, starlight hover, warm horizon focus.
+
+[bar]
+background = "#0c1424"
+background-alpha = 0.88
+text = "#d9d9d2"
+active = "#d9a58c"
+scale-with-font = true
+size-horizontal = 30
+size-vertical = 30
+
+[hyprland]
+active-border = "#d9a58c #91accb 35deg"
+active-border-foreground = "#d9a58c"
+
+[controls]
+normal-color = "#a8b8b9"
+normal-fill-alpha = 0.025
+normal-border = "#51666b"
+normal-border-width = 1
+normal-border-alpha = 0.45
+hover-cursor-color = "#bacde2"
+hover-cursor-fill-alpha = 0.09
+hover-cursor-border = "#bacde2"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.65
+focus-color = "#d9d9d2"
+focus-fill-alpha = 0.1
+focus-border = "#d9a58c"
+focus-border-width = 1
+focus-border-alpha = 1.0
+selected-color = "#d9d9d2"
+selected-fill-alpha = 0.2
+selected-border = "#d9a58c"
+selected-border-width = "0 0 0 2"
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.25
+selection-fill-alpha = 0.32
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#172438"
+background-alpha = 0.95
+text = "#d9d9d2"
+border = "#6d8387"
+border-alpha = 0.9
+border-width = 1
+
+[tooltip]
+background = "#172438"
+background-alpha = 0.98
+text = "#d9d9d2"
+border = "#51666b"
+border-alpha = 0.7
+
+[notifications]
+background = "#172438"
+background-alpha = 0.96
+text = "#d9d9d2"
+border = "#51666b"
+border-alpha = 0.8
+border-width = 1
+countdown = "#d9a58c"
+
+[launcher]
+background = "#172438"
+background-alpha = 0.97
+text = "#6d8387"
+border = "#51666b"
+border-alpha = 0.85
+scrim = "#0c1424"
+scrim-alpha = 0.56
+selected-background = "#263850"
+selected-background-alpha = 1.0
+selected-text = "#d9d9d2"
+selected-border = "#d9a58c"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#172438"
+background-alpha = 0.97
+text = "#6d8387"
+border = "#51666b"
+border-alpha = 0.85
+scrim = "#0c1424"
+scrim-alpha = 0.54
+selected-background = "#263850"
+selected-background-alpha = 1.0
+selected-text = "#d9d9d2"
+selected-border = "#d9a58c"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#172438"
+background-alpha = 0.97
+text = "#d9d9d2"
+text-error = "#bf827d"
+border = "#51666b"
+border-error = "#bf827d"
+border-alpha = 1.0
+scrim = "#0c1424"
+scrim-alpha = 0.64
+accent = "#d9a58c"
+
+[lock]
+background = "#172438"
+background-alpha = 0.9
+text = "#d9d9d2"
+placeholder = "#6d8387"
+text-error = "#bf827d"
+border = "#51666b"
+border-active = "#d9a58c"
+border-error = "#bf827d"
+border-alpha = 1.0
+selection = "#d9a58c"
+selection-alpha = 0.32
+
+[image-picker]
+scrim = "#0c1424"
+scrim-alpha = 0.61
+text = "#d9d9d2"
+selected-border = "#d9a58c"
+selected-border-alpha = 1.0
+unselected-border = "#51666b"
+unselected-border-alpha = 0.58
